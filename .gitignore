@@ -1,0 +1,16 @@
+*/db/
+*/incremental_db/
+*/simulation/
+*/output_files/
+/work/
+/.idea/
+*.bak
+*.qws
+*.mpf
+*.cr.mti
+*.txt
+*.rpt
+/HW4/*/db/
+/HW4/*/incremental_db/
+/HW4/*/output_files/
+/HW4/*/simulation/
